@@ -15,4 +15,4 @@ This is a campus help page for Air University. It helps the students in any emer
 - Member 3: Emaan Fatima-Research, GitHub, ZIP, data folder
 
 ## Live link
-https://2601769.github.io/campus-help/
+https://github.com/2601769/campus-help
